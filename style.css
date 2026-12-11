@@ -266,6 +266,8 @@ canvas {
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
   margin-top: 12px;
   padding: 14px 16px;
 }
@@ -273,6 +275,7 @@ canvas {
 /* Legal footer link */
 .game-footer .footer-link,
 .game-footer .footer-link:visited {
+  
   color: #d9f5ff;
   font-family: Arial, sans-serif;
   font-size: 15px;
